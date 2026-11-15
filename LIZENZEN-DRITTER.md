@@ -55,6 +55,11 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
+Rückfrage beim Autor: Auf unsere Frage, ob ihm diese Form der Nennung recht ist, antwortete Lars Kreisz (kraiz) am
+15.11.2026, er brauche keine Namensnennung – er habe übernommen, was BorgNumberOne und andere herausgefunden haben,
+und solche Protokollinformationen sollten frei zugänglich sein ([Antwort in Issue #23](https://github.com/kraiz/hassio-weishaupt/issues/23#issuecomment-6893836885)).
+Die Nennung und der MIT-Text bleiben trotzdem stehen.
+
 ## Nur verlinkt oder beim Bauen geladen (nicht im Repository)
 
 | Teil | Wo | Lizenz |

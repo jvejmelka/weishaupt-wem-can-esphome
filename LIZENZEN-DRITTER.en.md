@@ -55,6 +55,11 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
+Asked the author: to our question whether this form of attribution is fine with him, Lars Kreisz (kraiz) replied on
+15 Nov 2026 that he needs no attribution – he took what BorgNumberOne and others had found out, and such protocol
+information should be freely accessible ([reply in issue #23](https://github.com/kraiz/hassio-weishaupt/issues/23#issuecomment-6893836885)).
+The attribution and the MIT text stay in place anyway.
+
 ## Only linked or loaded at build time (not in the repository)
 
 | Part | Where | License |
